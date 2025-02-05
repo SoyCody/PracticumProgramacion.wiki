@@ -1,0 +1,1 @@
+Antes que nada debemos buscar qué librerías nos pueden ayudar con la ejecución de nuestro programa, porque tomemos en cuenta que las librerías las cuales vienen previamente instaladas no hay alguna que pueda leer archivos CSV y manipularlos
